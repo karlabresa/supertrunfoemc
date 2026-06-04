@@ -101,8 +101,20 @@ int main() {
     printf("Densidade Populacional: %.2f hab/km² \n", DensidadePopulacional2);
     printf("PIB per capita: %.2f Reais \n", PIBPerCapita2);
     printf("SUPER PODER: %.2f up \n", SuperPoder2);
-    printf("=============================== \n");
+    printf("=============================== \n \n");
 
+
+    printf("=============================== \n");
+    printf("======= RESULTADOS ============ \n");
+    printf("=============================== \n");
+    printf("POPULAÇÃO: CARTA 1 VENCEU (%d) \n", Populacao1 > Populacao2);
+    printf("ÁREA: CARTA 1 VENCEU (%d) \n", Area1 > Area2);
+    printf("PIB: CARTA 1 VENCEU (%d) \n", PIB1 > PIB2);
+    printf("PONTOS TURÍSTICOS: CARTA 1 VENCEU (%d) \n", PontosTuristicos1 > PontosTuristicos2);
+    printf("DENSIDADE POPULACIONAL: CARTA 1 VENCEU (%d) \n", DensidadePopulacional1 < DensidadePopulacional2);
+    printf("PIB PER CAPITA: CARTA 1 VENCEU (%d) \n", PIBPerCapita1 > PIBPerCapita2);
+    printf("SUPER PODER: CARTA 1 VENCEU (%d) \n", SuperPoder1 > SuperPoder2);
+    printf("=============================== \n");
     printf("=============================== \n");
     
     
