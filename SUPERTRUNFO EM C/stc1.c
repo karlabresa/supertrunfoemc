@@ -4,12 +4,14 @@ int main() {
     char Estado[50];
     char Codigo [30];
     char Cidade[50];
-    int Populacao;
-    float Area;
-    float PIB;
-    int PontosTuristicos;
+    int Populacao1, Populacao2;
+    float Area1, Area2;
+    float PIB1, PIB2;
+    float PontosTuristicos1, PontosTuristicos2;
     float DensidadePopulacional1, DensidadePopulacional2;
-    float PIBPerCapita1, PIBPerCapita2; //cabeçalho com variáveis
+    float PIBPerCapita1, PIBPerCapita2; 
+    float SuperPoder1, SuperPoder2;
+    //cabeçalho com variáveis
 
     printf("Olá! Bem vindo ao SUPER TRUNFO, o jogo de cartas mais divertido do mundo! \n");
     printf("Vamos cadastrar! Digite o nome do estado: \n"); //mostra informação ao usuario
@@ -24,19 +26,20 @@ int main() {
     fgets(Cidade, 50, stdin); // fgets permite ler nomes com espaços
 
     printf("Digite a população: \n"); //printf mostra a informação
-    scanf("%d", &Populacao); // scanf recebe a informação 
+    scanf("%d", &Populacao1); // scanf recebe a informação 
 
     printf("Digite a área: \n"); //printf mostra a informação
-    scanf("%f", &Area); // scanf recebe a informação
+    scanf("%f", &Area1); // scanf recebe a informação
     
     printf("Digite o PIB: \n"); //printf mostra a informação
-    scanf("%f", &PIB); // scanf recebe a informação
+    scanf("%f", &PIB1); // scanf recebe a informação
 
     printf("Digite a quantidade de pontos turísticos: \n"); //printf mostra a informação
-    scanf("%d", &PontosTuristicos); // scanf recebe a informação
+    scanf("%f", &PontosTuristicos1); // scanf recebe a informação
 
-    DensidadePopulacional1 = (Populacao / Area); //Calcula a densidade populacional sendo popoluação divida pela area
-    PIBPerCapita1 = (PIB / Populacao); // Calcula o PIB per capita sendo PIB dividido por população
+    DensidadePopulacional1 = (Populacao1 / Area1); //Calcula a densidade populacional sendo popoluação divida pela area
+    PIBPerCapita1 = (PIB1 / Populacao1); // Calcula o PIB per capita sendo PIB dividido por população
+    SuperPoder1 = Populacao1 + Area1 + PIB1 + PontosTuristicos1 + PIBPerCapita1 - DensidadePopulacional2;
 
 
     printf("=============================== \n"); // apenas estético
@@ -44,12 +47,13 @@ int main() {
     printf("Estado: %s \n", Estado);
     printf("Código da carta: %s \n",Codigo);
     printf("Cidade: %s \n", Cidade);
-    printf("População: %d \n", Populacao);
-    printf("Área: %.2f km² \n", Area);
-    printf("PIB: %.2f de reais \n", PIB);
-    printf("Pontos turísticos: %d \n", PontosTuristicos);
+    printf("População: %d \n", Populacao1);
+    printf("Área: %.2f km² \n", Area1);
+    printf("PIB: %.2f de reais \n", PIB1);
+    printf("Pontos turísticos: %.0f \n", PontosTuristicos1);
     printf("Densidade Populacional: %.2f hab/km² \n", DensidadePopulacional1);
     printf("PIB per capita: %.2f Reais \n", PIBPerCapita1);
+    printf("SUPER PODER: %.2f up \n", SuperPoder1);
     printf("=============================== \n");
 
     printf("Carta cadastrada com sucesso! Vamos cadastrar outra? \n"); //printf mostra a informação
@@ -70,37 +74,37 @@ int main() {
     fgets(Cidade, 50, stdin); // permite ler espaços
 
     printf("Digite a população: \n"); //printf mostra a informação
-    scanf("%d", &Populacao); // scanf recebe a informação
+    scanf("%d", &Populacao2); // scanf recebe a informação
 
     printf("Digite a área: \n"); //printf mostra a informação
-    scanf("%f", &Area); // scanf recebe a informação
+    scanf("%f", &Area2); // scanf recebe a informação
 
     printf("Digite o PIB: \n"); //printf mostra a informação
-    scanf("%f", &PIB); // scanf recebe a informação
+    scanf("%f", &PIB2); // scanf recebe a informação
 
     printf("Digite a quantidade de pontos turísticos: \n"); //printf mostra a informação
-    scanf("%d", &PontosTuristicos); // scanf recebe a informação
+    scanf("%f", &PontosTuristicos2); // scanf recebe a informação
 
-    DensidadePopulacional2 = (Populacao / Area); //Calcula a densidade populacional sendo popoluação divida pela area
-    PIBPerCapita2 = (PIB / Populacao); // Calcula o PIB per capita sendo PIB dividido por população
-
+    DensidadePopulacional2 = (Populacao2 / Area2); //Calcula a densidade populacional sendo popoluação divida pela area
+    PIBPerCapita2 = (PIB2 / Populacao2); // Calcula o PIB per capita sendo PIB dividido por população
+    SuperPoder2 = Populacao2 + Area2 + PIB2 + PontosTuristicos2 + PIBPerCapita2 - DensidadePopulacional2; // calcular o super poder
 
     printf("=============================== \n"); // apenas estetico
     printf("Carta: 2 \n"); // mostra toda a info cadastrada ao usuario
     printf("Estado: %s \n", Estado);
     printf("Código da carta: %s \n", Codigo);
     printf("Cidade: %s \n", Cidade);
-    printf("População: %d \n", Populacao);
-    printf("Área: %.2f km² \n", Area);
-    printf("PIB: %.2f de Reais \n", PIB);
-    printf("Pontos turísticos: %d \n", PontosTuristicos);
+    printf("População: %d \n", Populacao2);
+    printf("Área: %.2f km² \n", Area2);
+    printf("PIB: %.2f de Reais \n", PIB2);
+    printf("Pontos turísticos: %.2f \n", PontosTuristicos2);
     printf("Densidade Populacional: %.2f hab/km² \n", DensidadePopulacional2);
     printf("PIB per capita: %.2f Reais \n", PIBPerCapita2);
+    printf("SUPER PODER: %.2f up \n", SuperPoder2);
     printf("=============================== \n");
 
-    printf("Cartas cadastradas com sucesso, até logo!"); //printf mostra a informação
-
     printf("=============================== \n");
+    
     
     return 0;
 }
